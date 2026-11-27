@@ -54,6 +54,8 @@ Adapty, Amplitude and Firebase Crashlytics are integrated. A clean checkout need
 
 ## Background and attribution
 
+For the ongoing learning workflow, see the Turkish [30-day GitHub development plan](docs/GUNLUK_GITHUB_PROGRAMI.md) and [work log](docs/CALISMA_GUNLUGU.md). Issue and pull request templates are included in `.github/`.
+
 This project began with Paul Hudson's [Hacking with Swift Project 7](https://github.com/twostraws/HackingWithSwift/tree/main/SwiftUI/project7) and was extended with a monthly dashboard, budgeting, receipt recognition, validation, exports, optional service integrations, and tests. Development included AI assistance. See [Third-party notices](THIRD_PARTY_NOTICES.md) for the original source license.
 
 The Turkish documents in `docs/` record the learning and development process. Older learning notes describe earlier snapshots; the current source code and service setup guide take precedence.
