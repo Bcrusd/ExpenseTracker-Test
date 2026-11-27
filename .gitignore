@@ -1,0 +1,12 @@
+.DS_Store
+xcuserdata/
+*.xcuserstate
+DerivedData/
+.build/
+*.xcarchive
+*.ipa
+docs/backups/
+
+# Local service configuration
+iExpense/iExpenseServices.plist
+iExpense/GoogleService-Info.plist

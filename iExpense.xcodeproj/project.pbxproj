@@ -6,6 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		A537C39452934F7C00000082 /* Adapty in Frameworks */ = {isa = PBXBuildFile; productRef = A537C39452934F7C0000001E /* Adapty */; };
+		A537C39452934F7C0000008C /* AmplitudeSwift in Frameworks */ = {isa = PBXBuildFile; productRef = A537C39452934F7C00000028 /* AmplitudeSwift */; };
+		A537C39452934F7C00000096 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = A537C39452934F7C00000032 /* FirebaseCore */; };
+		A537C39452934F7C00000097 /* FirebaseCrashlytics in Frameworks */ = {isa = PBXBuildFile; productRef = A537C39452934F7C00000033 /* FirebaseCrashlytics */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		C4867EF72FC6024B004809AA /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -52,6 +59,10 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A537C39452934F7C00000082 /* Adapty in Frameworks */,
+				A537C39452934F7C0000008C /* AmplitudeSwift in Frameworks */,
+				A537C39452934F7C00000096 /* FirebaseCore in Frameworks */,
+				A537C39452934F7C00000097 /* FirebaseCrashlytics in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -112,6 +123,10 @@
 			);
 			name = iExpense;
 			packageProductDependencies = (
+				A537C39452934F7C0000001E /* Adapty */,
+				A537C39452934F7C00000028 /* AmplitudeSwift */,
+				A537C39452934F7C00000032 /* FirebaseCore */,
+				A537C39452934F7C00000033 /* FirebaseCrashlytics */,
 			);
 			productName = iExpense;
 			productReference = C4867EE92FC60249004809AA /* iExpense.app */;
@@ -192,6 +207,11 @@
 			knownRegions = (
 				en,
 				Base,
+			);
+			packageReferences = (
+				A537C39452934F7C00000064 /* AdaptySDK-iOS */,
+				A537C39452934F7C00000065 /* Amplitude-Swift */,
+				A537C39452934F7C00000066 /* firebase-ios-sdk */,
 			);
 			mainGroup = C4867EE02FC60249004809AA;
 			minimizedProjectReferenceProxies = 1;
@@ -398,6 +418,7 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_FILE = "Config/iExpense-Info.plist";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
@@ -429,6 +450,7 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_FILE = "Config/iExpense-Info.plist";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
@@ -570,6 +592,31 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+/* Begin XCRemoteSwiftPackageReference section */
+		A537C39452934F7C00000064 /* AdaptySDK-iOS */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/adaptyteam/AdaptySDK-iOS.git";
+			requirement = { kind = exactVersion; version = 4.4.0; };
+		};
+		A537C39452934F7C00000065 /* Amplitude-Swift */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/amplitude/Amplitude-Swift.git";
+			requirement = { kind = exactVersion; version = 1.20.0; };
+		};
+		A537C39452934F7C00000066 /* firebase-ios-sdk */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
+			requirement = { kind = exactVersion; version = 13.2.0; };
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A537C39452934F7C0000001E /* Adapty */ = {isa = XCSwiftPackageProductDependency; package = A537C39452934F7C00000064 /* AdaptySDK-iOS */; productName = Adapty; };
+		A537C39452934F7C00000028 /* AmplitudeSwift */ = {isa = XCSwiftPackageProductDependency; package = A537C39452934F7C00000065 /* Amplitude-Swift */; productName = AmplitudeSwift; };
+		A537C39452934F7C00000032 /* FirebaseCore */ = {isa = XCSwiftPackageProductDependency; package = A537C39452934F7C00000066 /* firebase-ios-sdk */; productName = FirebaseCore; };
+		A537C39452934F7C00000033 /* FirebaseCrashlytics */ = {isa = XCSwiftPackageProductDependency; package = A537C39452934F7C00000066 /* firebase-ios-sdk */; productName = FirebaseCrashlytics; };
+/* End XCSwiftPackageProductDependency section */
+
 	};
 	rootObject = C4867EE12FC60249004809AA /* Project object */;
 }
