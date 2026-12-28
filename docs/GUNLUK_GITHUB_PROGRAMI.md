@@ -35,7 +35,19 @@ Yalnızca 15 dakikan varsa bir davranışı dene, sonucu ve sıradaki adımı ya
 
 ## Görevi nasıl yürüteceğiz
 
-1. Tek iş seç. GitHub'da **Issues → New issue → Çalışma görevi** şablonuyla hedef ve bitiş koşulunu yaz. İlk başlık `D01 — Uygulamanın mevcut davranışını incele` olabilir.
+İlk hafta için gerçek GitHub görevleri açıldı ve Bcrusd hesabına atandı. [Ana takip kaydı #6](https://github.com/Bcrusd/ExpenseTracker-Test/issues/6) üzerinden ilerle. Aynı görevleri yeniden açma:
+
+| Plan günü | GitHub görevi |
+| --- | --- |
+| D01 | [#7 — Uygulamayı incele](https://github.com/Bcrusd/ExpenseTracker-Test/issues/7) |
+| D02 | [#8 — İlk dal ve PR](https://github.com/Bcrusd/ExpenseTracker-Test/issues/8) |
+| D03 | [#9 — Veri akışı](https://github.com/Bcrusd/ExpenseTracker-Test/issues/9) |
+| D04 | [#10 — Para girişi kontrolü](https://github.com/Bcrusd/ExpenseTracker-Test/issues/10) |
+| D05 | [#11 — Sınır testi](https://github.com/Bcrusd/ExpenseTracker-Test/issues/11) |
+| D06 | [#12 — Erişilebilirlik incelemesi](https://github.com/Bcrusd/ExpenseTracker-Test/issues/12) |
+| D07 | [#13 — Haftalık değerlendirme](https://github.com/Bcrusd/ExpenseTracker-Test/issues/13) |
+
+1. Tek iş seç. İlk hafta yukarıdaki mevcut görevi kullan. Yeni bir iş gerekiyorsa GitHub'da **Issues → New issue → Çalışma görevi** şablonuyla hedef ve bitiş koşulunu yaz.
 2. GitHub Desktop'ta doğru depoyu aç, **Fetch origin** yap. Gelen değişiklik varsa ve yerel çalışman temizse **Pull origin** ile al.
 3. **Current Branch → New Branch** ile örneğin `codex/d01-app-review` dalını aç. Başka görevin yarım değişikliklerini ekleme.
 4. Tek işi yap. Davranış değiştiyse ilgili testi veya kullanım senaryosunu kontrol et; yalnızca belge değiştiyse yazım ve bağlantı kontrolü yeterli.
