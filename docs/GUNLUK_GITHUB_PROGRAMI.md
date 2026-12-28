@@ -59,11 +59,11 @@ Her gün ayrı PR gerekmez. Bir özelliğin uygulama ve test günleri aynı PR'd
 
 ## Günlük görevler
 
-Kodlar plan kimliğidir; gerçek GitHub issue numarası değildir. Görevler henüz yapılmadı. Bir iş uzun sürerse sonraki güne taşırız; bitiş koşulu takvimden önemlidir.
+İlerlemeyi [çalışma günlüğünden](CALISMA_GUNLUGU.md) takip edebilirsin. Gün numaraları ile GitHub görev numaraları farklıdır.
 
 | Bitti | Gün | Görev | Tamamlanma koşulu |
 | --- | --- | --- | --- |
-| [ ] | 01 | Uygulamayı yeniden tanı | Üç kurgu harcama ekle, birini düzenle, uygulamayı yeniden aç; gerçek sonuçları günlüğe yaz. |
+| [x] | 01 | Uygulamayı yeniden tanı | Üç kurgu harcama ekle, birini düzenle, uygulamayı yeniden aç ve gerçek sonuçları günlüğe yaz. |
 | [ ] | 02 | İlk dal ve PR akışını tamamla | 1. günün notunu ayrı dalda gönder; PR'da denediğin işlemler belli olsun. |
 | [ ] | 03 | Veri akışını anlat | `AddView` girdisinden `Expenses.items` güncellemesine ve diske kayda kadar akışı kendi cümlelerinle yaz. |
 | [ ] | 04 | Para girişi sınırlarını incele | Boşluk, sıfır, negatif, yanlış ayırıcı ve üç ondalık basamağı dene; beklenen ve gerçek sonuçları yaz. |
@@ -94,7 +94,7 @@ Kodlar plan kimliğidir; gerçek GitHub issue numarası değildir. Görevler hen
 | [ ] | 29 | Projeni kendi cümlelerinle anlat | Durum yönetimi, kayıt, para birimi ayrımı, test ve fiş okumayı birer paragrafla açıkla. |
 | [ ] | 30 | Portfolyo değerlendirmesi yap | Birleştirilen işleri, açık sorunları, sonraki üç hedefi ve doğrulanan özelliklerle kısa demo hazırla. |
 
-## Bugünkü ilk görevin
+## D01 kontrol adımları
 
 **D01 — Mevcut davranışı incele.** Bugün uygulama kodunu değiştirme.
 
